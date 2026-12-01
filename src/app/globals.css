@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+/* Mandarin Lab design tokens — warm off-white, muted rose, soft pink, subtle gray. */
+@theme {
+  --color-bg: #fbf8f6;
+  --color-surface: #ffffff;
+  --color-ink: #2b2527;
+  --color-muted: #7a7073;
+  --color-line: #ebe4e1;
+  --color-rose: #b4636f;
+  --color-rose-dark: #94505b;
+  --color-blush: #f7e6e8;
+  --color-blush-2: #fbf0f1;
+  --color-ok: #4f8a6b;
+  --color-warn: #b7862f;
+  --color-bad: #b4493f;
+  --font-sans: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", system-ui, sans-serif;
+  --font-zh: "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", "Microsoft YaHei", sans-serif;
+  --radius-xl: 14px;
+  --radius-2xl: 18px;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+body {
+  background: var(--color-bg);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 1.55;
+}
+.zh {
+  font-family: var(--font-zh);
+  letter-spacing: 0.02em;
+}
+.pinyin {
+  font-family: var(--font-sans);
+  color: var(--color-rose-dark);
+  letter-spacing: 0.01em;
+}
+:focus-visible {
+  outline: 2px solid var(--color-rose);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+.safe-bottom {
+  padding-bottom: env(safe-area-inset-bottom);
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}
